@@ -12,7 +12,7 @@ A secure, grounded RAG backend for internal policy documents. Users ask natural-
 ### Install
 
 ```bash
-git clone <repo>
+git clone git@github.com:ariel-lesmana/context-bridge.git
 cd context-bridge
 python -m venv .venv
 source .venv/bin/activate
